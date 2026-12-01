@@ -1,0 +1,72 @@
+{
+  "movie": "Avengers: Doomsday",
+  "target_date": "2026-12-17",
+  "city": "Chennai",
+  "interval_minutes": 5,
+  "browser_channel": "chrome",
+  "headless": true,
+  "check_bookmyshow": false,
+  "keep_pc_awake": true,
+  "sender_email": "",
+  "recipients": [],
+  "priority_watch_venues": [
+    "PVR XB Mall",
+    "XB Mall",
+    "PVR Heritage",
+    "Varadharaja",
+    "Vettri"
+  ],
+  "urls": {
+    "district": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735",
+    "pvr": "https://www.pvrcinemas.com/moviesessions/Chennai/AVENGERS-DOOMSDAY/35312",
+    "bookmyshow_movie": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/ET00439706",
+    "bookmyshow_en_3d": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=ET00526306&language=english&refEventCode=ET00526306"
+  },
+  "baselines": {
+    "district": [
+      "Sangam Cinemas (4K RGB Laser Dolby Atmos 64CH | Couple Sofa), Kilpauk, Chennai",
+      "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai",
+      "EGA Cinemas (RGB LASER | Dolby Audio | Couple Sofa), Kilpauk, Chennai",
+      "AGS Cinemas, Villivakkam, Chennai",
+      "AGS Cinemas, Maduravoyal, Chennai",
+      "AGS Cinemas OMR, Navlur, Chennai",
+      "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "PVR Sathyam, Royapettah, Chennai",
+      "PVR VR Mall, Anna Nagar, Chennai",
+      "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "Seven Screen's Cinemas, Kilambakkam, Chennai",
+      "INOX The Marina Mall OMR, Egatoor, Chennai"
+    ],
+    "pvr": [
+      "INOX Luxe Phoenix Market City, Velachery (formerly Jazz Cinemas)Chennai",
+      "PVR Palazzo-The Nexus Vijaya Mall",
+      "PVR AEROHUB Chennai",
+      "PVR Sathyam Royapettah Chennai",
+      "PVR VR Chennai Anna Nagar",
+      "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "INOX The Marina Mall, OMR, Chennai"
+    ],
+    "bookmyshow": [
+      "PVR: Aerohub, Chennai",
+      "PVR: Sathyam, Royapettah",
+      "AGS Cinemas: Maduravoyal",
+      "INOX: The Marina Mall, OMR",
+      "PVR: Palazzo, The Nexus Vijaya Mall",
+      "AGS Cinemas OMR: Navlur",
+      "PVR: VR Chennai, Anna Nagar",
+      "INOX: LUXE Phoenix Market City, Velachery",
+      "AGS Cinemas: Villivakkam",
+      "HDFC Millennia PVR: Escape-Express Avenue Mall"
+    ]
+  },
+  "already_alerted": {
+    "district": [],
+    "pvr": [],
+    "bookmyshow": [
+      "Devi Cineplex: Anna Salai, Chennai"
+    ]
+  },
+  "last_checked": "2026-12-01T12:30:13+05:30"
+}
